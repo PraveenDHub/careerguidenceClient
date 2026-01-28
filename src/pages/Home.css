@@ -1,0 +1,285 @@
+/* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #f27435; /* Orange color from the image */
+  --text-dark: #2d2d2d;
+  --text-light: #666;
+  --bg-color: #ffffff;
+  --white: #ffffff;
+  --max-width: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--primary-color);
+}
+
+.logo-icon {
+  width: 30px;
+  height: 30px;
+  background-color: var(--primary-color);
+  border-radius: 50% 50% 0 50%; /* Abstract shape */
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary-color);
+}
+
+.signup-btn {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  box-shadow: 0 4px 10px rgba(242, 116, 53, 0.3);
+}
+
+.signup-btn:hover {
+  background-color: #d65f26;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: var(--text-dark);
+  transition: all 0.3s ease;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 0;
+  min-height: 80vh;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 50%;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-title .highlight {
+  color: var(--primary-color);
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 30px;
+  max-width: 90%;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.get-started-btn {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(242, 116, 53, 0.4);
+  transition: transform 0.2s;
+}
+
+.get-started-btn:hover {
+  transform: translateY(-2px);
+}
+
+.explore-more {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.explore-icon {
+  width: 24px;
+  height: 24px;
+  background-color: #fff4ef;
+  color: var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Background floating elements (circles) */
+.bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  background-color: #fcdbc9;
+  z-index: -1;
+  opacity: 0.5;
+}
+
+.c1 { width: 50px; height: 50px; top: 10%; left: 5%; }
+.c2 { width: 20px; height: 20px; top: 20%; left: 10%; background-color: var(--primary-color); }
+.c3 { width: 100px; height: 100px; bottom: 10%; right: 5%; opacity: 0.2;}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .navbar {
+      padding: 15px 0;
+  }
+
+  .hamburger {
+      display: flex;
+      z-index: 1001; /* Above mobile menu */
+  }
+
+  /* Hamburger Animation */
+  .hamburger.active .bar:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+  }
+  .hamburger.active .bar:nth-child(2) {
+      opacity: 0;
+  }
+  .hamburger.active .bar:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .nav-links {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 70%;
+      height: 100vh;
+      background-color: var(--white);
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+      transition: right 0.3s ease-in-out;
+      z-index: 1000;
+  }
+
+  .nav-links.active {
+      right: 0;
+  }
+
+  .signup-btn {
+      margin-top: 20px;
+  }
+
+  .hero {
+      flex-direction: column;
+      text-align: center;
+      padding-top: 30px;
+  }
+
+  .hero-content {
+      max-width: 100%;
+      margin-bottom: 40px;
+  }
+
+  .hero-title {
+      font-size: 2.5rem;
+  }
+
+  .hero-description {
+      margin: 0 auto 30px;
+  }
+
+  .hero-actions {
+      justify-content: center;
+  }
+
+  .hero-image {
+      max-width: 90%;
+  }
+}

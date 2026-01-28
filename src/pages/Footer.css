@@ -1,0 +1,212 @@
+/* Footer Styles */
+.footer {
+  background-color: #fff4ef; /* Light peach background from image */
+  position: relative;
+  padding-top: 100px; /* Space for the floating CTA */
+  margin-top: 100px; /* Space from previous section content */
+}
+
+/* Call to Action Banner */
+.cta-banner {
+  background-color: #e86c30; /* Specific banner orange */
+  border-radius: 15px;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: -60px; /* Pulls banner up to overlap sections */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: var(--max-width);
+  box-shadow: 0 10px 30px rgba(232, 108, 48, 0.3);
+  z-index: 10;
+}
+
+.cta-text {
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.cta-btn {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 12px 35px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: white;
+  color: #e86c30;
+}
+
+/* Footer Content Layout */
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 20px 60px;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 160px;
+}
+
+.brand-col {
+  flex: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  text-decoration: none;
+}
+
+.logo-icon-sm {
+  width: 25px;
+  height: 25px;
+  background-color: #f27435;
+  border-radius: 50% 50% 0 50%;
+}
+
+.footer-logo span {
+  color: #f27435;
+}
+
+/* Social Icons */
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+}
+
+.fb { background-color: #3b5998; }
+.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.tw { background-color: #1da1f2; }
+
+/* Links Columns */
+.footer-links-group {
+  display: flex;
+  flex: 3;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.col-title {
+  font-size: 1.1rem;
+  color: #2d2d2d;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #666;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f27435;
+}
+
+/* Bottom Copyright Section */
+.footer-bottom {
+  position: relative;
+  background-color: #e86c30;
+  padding: 25px 20px;
+  text-align: center;
+  margin-top: 20px;
+  /* Creative curved top edge using border-radius */
+  border-top-left-radius: 50% 20px;
+  border-top-right-radius: 50% 20px;
+}
+
+.copyright-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 30px;
+    width: 85%;
+  }
+  
+  .cta-text {
+    font-size: 1.5rem;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding-top: 100px;
+  }
+
+  .brand-col {
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .footer-links-group {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .footer-col {
+    min-width: 140px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+    .footer-links-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
